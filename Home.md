@@ -1,9 +1,7 @@
 
 ### Stars 2020
 
-## An Update to a
-## Classic Stern 
-## Pinball Machine
+## An Update to a Classic Stern Pinball Machine
 
 Manufactured in 1978, Stars was one of Sterns first solid state pinball machines. It was the first machine designed by Steve Kirk, and contains a post between the flippers that came to be known as the “Kirk Post.” 
 
