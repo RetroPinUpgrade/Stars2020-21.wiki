@@ -24,3 +24,10 @@ The new features include:
 Because this implementation only addresses the PIA chips on the MPU board, it eliminates the need for the PROM, RAM, and cRAM chips at U2, U6, U7, and U8. Because of this, MPU boards with damaged chips or sockets at those locations can still be used. This implementation also uses the EEPROM on the Arduino to store the high score, credits, and audit values, so a battery on the MPU is also not required.  
   
 With the addition of a 74LS125 (line buffer), the Arduino can be "dual-booted" with the original M6800. 
+
+This project uses the base library called BallySternOS. 
+To learn how to build the hardware for this project, head over to the hardware section on the BallySternOS repository.
+Read on for descriptions of:
+* [[Self-test, audit, and parameter adjustment]]
+* [[Attract Mode]]
+* [[Game Play]]
